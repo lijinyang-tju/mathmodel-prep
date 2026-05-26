@@ -1,0 +1,265 @@
+% ============================================================
+% 华为杯中国研究生数学建模竞赛 LaTeX 模板
+% 参照 2025 第二十二届官方格式规范
+% ============================================================
+\documentclass[12pt,a4paper]{ctexart}
+
+% ---------- 页面设置 ----------
+\usepackage[top=2.5cm, bottom=2.5cm, left=2.5cm, right=2.5cm]{geometry}
+\usepackage{amsmath,amssymb,amsfonts}
+\usepackage{graphicx}
+\usepackage{float}
+\usepackage{booktabs}
+\usepackage{multirow}
+\usepackage{array}
+\usepackage{caption}
+\usepackage{subcaption}
+\usepackage{algorithm}
+\usepackage{algpseudocode}
+\usepackage{listings}
+\usepackage{xcolor}
+\usepackage{hyperref}
+\usepackage{enumitem}
+\usepackage{fancyhdr}
+\usepackage{titlesec}
+
+% ---------- 代码高亮 ----------
+\lstset{
+    basicstyle=\small\ttfamily,
+    breaklines=true,
+    frame=single,
+    numbers=left,
+    numberstyle=\tiny,
+    keywordstyle=\color{blue},
+    commentstyle=\color{gray},
+    stringstyle=\color{red},
+}
+
+% ---------- 页眉页脚 ----------
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[C]{\small 中国研究生数学建模竞赛}
+\fancyfoot[C]{\thepage}
+\renewcommand{\headrulewidth}{0.4pt}
+
+% ---------- 封皮 ----------
+% 官方要求：首页为封皮，包含竞赛Logo、试题编号、队伍编号
+% 社区模板用 \includegraphics{logo.pdf} 插入官方Logo
+% 封皮之后所有页面不得出现学校、姓名、队伍编号
+
+\begin{document}
+
+% ============================================================
+% 首页封皮
+% ============================================================
+\thispagestyle{empty}
+\begin{center}
+    \vspace*{2cm}
+    {\zihao{0}\textbf{中国研究生数学建模竞赛}}\\[1cm]
+    \rule{0.8\textwidth}{0.8pt}\\[1.5cm]
+
+    {\zihao{3}\textbf{论文标题}}\\[0.5cm]
+    {\zihao{-3}\textbf{——副标题（可选）}}\\[3cm]
+
+    \begin{tabular}{rl}
+        {\zihao{4}试题编号：} & {\zihao{4} A / B / C / D / E / F} \\[0.5cm]
+        {\zihao{4}队伍编号：} & {\zihao{4} 25XXXXXXXX} \\
+    \end{tabular}
+
+    \vfill
+    {\zihao{5}2026年9月}
+\end{center}
+
+\newpage
+
+% ============================================================
+% 摘要
+% ============================================================
+\section*{摘\quad 要}
+\addcontentsline{toc}{section}{摘要}
+
+% 摘要不超过2页
+
+本文针对<问题背景>，建立了<模型概述>。主要工作如下：
+
+针对问题一，<简述方法与模型>。结果表明<关键结果>。
+
+针对问题二，<简述方法与模型>。结果表明<关键结果>。
+
+针对问题三，<简述方法与模型>。结果表明<关键结果>。
+
+针对问题四，<简述方法与模型>。结果表明<关键结果>。
+
+灵敏度分析表明，<关键发现>。
+
+\textbf{关键词}：<关键词1>；<关键词2>；<关键词3>；<关键词4>；<关键词5>
+
+\newpage
+
+% ============================================================
+\tableofcontents
+\newpage
+% ============================================================
+
+% ============================================================
+\section{问题重述}
+% ============================================================
+
+\subsection{问题背景}
+
+<描述问题的现实背景和意义，1--2 段>
+
+\subsection{问题提出}
+
+\textbf{问题一：} <问题描述>
+
+\textbf{问题二：} <问题描述>
+
+\textbf{问题三：} <问题描述>
+
+\textbf{问题四：} <问题描述>
+
+\subsection{已有研究综述}
+
+<已有相关工作和方法，指出现有方法的不足和本文的改进方向>
+
+% ============================================================
+\section{模型假设与符号说明}
+% ============================================================
+
+\subsection{模型假设}
+
+\begin{enumerate}[label=(\arabic*)]
+    \item <假设1>
+    \item <假设2>
+    \item <假设3>
+    \item <假设4>
+    \item <假设5>
+\end{enumerate}
+
+\subsection{符号说明}
+
+\begin{table}[H]
+\centering
+\caption{主要符号说明}
+\begin{tabular}{clc}
+    \toprule
+    \textbf{序号} & \textbf{符号} & \textbf{含义} \\
+    \midrule
+    1 & $N$       & <含义> \\
+    2 & $x_i$     & <含义> \\
+    3 & $\alpha$  & <含义> \\
+    \bottomrule
+\end{tabular}
+\end{table}
+
+% ============================================================
+\section{问题一：<标题>的建模与求解}
+% ============================================================
+
+\subsection{数据分析与预处理}
+
+<数据来源、缺失值处理、异常值检测、归一化等>
+
+\subsection{模型建立}
+
+<模型的数学推导过程，从原理到公式>
+
+\subsection{模型求解}
+
+<算法步骤>
+
+\subsection{结果分析}
+
+<关键结果展示：表、图、分析>
+
+% ============================================================
+\section{问题二：<标题>的建模与求解}
+% ============================================================
+
+\subsection{数据分析与预处理}
+
+\subsection{模型建立}
+
+\subsection{模型求解}
+
+\subsection{结果分析}
+
+% ============================================================
+\section{问题三：<标题>的建模与求解}
+% ============================================================
+
+\subsection{数据分析与预处理}
+
+\subsection{模型建立}
+
+\subsection{模型求解}
+
+\subsection{结果分析}
+
+% ============================================================
+\section{问题四：<标题>的建模与求解}
+% ============================================================
+
+\subsection{数据分析与预处理}
+
+\subsection{模型建立}
+
+\subsection{模型求解}
+
+\subsection{结果分析}
+
+% ============================================================
+\section{灵敏度分析}
+% ============================================================
+
+<对模型中的关键参数进行敏感度分析，检验模型的鲁棒性>
+
+% ============================================================
+\section{模型评价与推广}
+% ============================================================
+
+\subsection{模型优点}
+
+\begin{enumerate}
+    \item <优点1>
+    \item <优点2>
+    \item <优点3>
+\end{enumerate}
+
+\subsection{模型缺点}
+
+\begin{enumerate}
+    \item <缺点1>
+    \item <缺点2>
+\end{enumerate}
+
+\subsection{模型推广}
+
+<模型在其他场景的应用可能性>
+
+% ============================================================
+\section*{参考文献}
+\addcontentsline{toc}{section}{参考文献}
+% ============================================================
+
+\begin{enumerate}[label={[\arabic*]}]
+    \item 作者1, 作者2. 文献标题[J]. 期刊名, 年份, 卷(期): 页码.
+    \item 作者. 书名[M]. 出版地: 出版社, 年份.
+    \item 作者. 论文标题[C]. 会议名称, 地点, 年份.
+\end{enumerate}
+
+% ============================================================
+\newpage
+\section*{附\quad 录}
+\addcontentsline{toc}{section}{附录}
+% ============================================================
+
+\subsection*{附录A：核心代码}
+
+% 以下为示例，比赛时替换为实际代码
+\begin{lstlisting}[language=Python, caption=核心算法]
+# Your code here
+\end{lstlisting}
+
+\end{document}

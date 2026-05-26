@@ -1,0 +1,22 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+*.egg-info/
+.env
+dist/
+build/
+.idea/
+*.log
+*.pdf
+*.docx
+*.png
+*.jpg
+*.aux
+*.out
+*.toc
+*.synctex.gz
+
+# 输出和参考资料
+output/
+references/
